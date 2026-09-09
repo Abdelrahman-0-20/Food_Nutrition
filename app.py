@@ -148,6 +148,4 @@ if search_term:
     else:
         st.write("No results found.")
 
-# Footer
-st.markdown("---")
-st.caption("Food Nutrition Dashboard - Data Analysis Application")
+
